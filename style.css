@@ -1,0 +1,50 @@
+* {
+ margin: 0;
+ box-sizing: border-box;
+}
+body {
+    background: url("https://cdn.imgchest.com/files/e4gdcpnbw4r.png");
+opacity: .5;
+background-repeat: no-repeat;
+}
+.container {
+max-width: 1400px;
+display: flex;
+flex-wrap: wrap;
+}
+.container > * {
+background-color: lightblue;
+font-size: 10rem;
+ color: blue;
+ border: 2px dashed blue;
+ margin: 0px 10px 15px 0px;
+}
+
+.box1 {
+  width: 188px; 
+  height: 200px;
+}
+.box2 {
+  width: 596px; 
+  height: 200px;
+}
+.box3 {
+  width: 596px; 
+  height: 200px;
+  margin: 0px 0px 15px 0px;
+}
+.box4 {
+  width: 1165px; 
+  height: 200px;
+  margin: 0px 10px 10px 0px;
+}
+.box5 {
+  width: 225px;
+  height: 200px;
+  margin: 0px 0px 10px 0px;
+}
+.box6 {
+  width: 1400px; 
+  height: 200px;
+  margin: 0px 0px 15px 0px;
+}
